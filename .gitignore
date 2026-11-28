@@ -1,0 +1,6 @@
+data/
+refs/
+*.fastq.gz
+*.bam
+.Rhistory
+.DS_Store
